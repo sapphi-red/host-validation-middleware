@@ -38,20 +38,20 @@
   },
   "devDependencies": {
     "@changesets/changelog-github": "^1.0.1",
-    "@changesets/cli": "^3.0.3",
+    "@changesets/cli": "^3.1.0",
     "@types/escape-html": "^1.0.4",
-    "@types/node": "^22.20.5",
+    "@types/node": "^22.20.7",
     "escape-html": "^1.0.3",
     "node-mocks-http": "^1.18.1",
-    "oxfmt": "^0.76.0",
-    "oxlint": "^1.91.0",
-    "oxlint-tsgolint": "^7.0.2005",
-    "tsdown": "^0.23.5",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "tsdown": "^0.23.7",
     "typescript": "^7.0.2",
     "vitest": "^4.1.12"
   },
   "engines": {
     "node": "^18.0.0 || >=20.0.0"
   },
-  "packageManager": "pnpm@11.28.11"
+  "packageManager": "pnpm@11.29.0"
 }
